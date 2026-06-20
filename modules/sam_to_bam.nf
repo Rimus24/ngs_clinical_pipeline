@@ -1,6 +1,6 @@
 process SAM_TO_BAM {
 
-    publishDir "results/alignment", mode: 'copy'
+    publishDir "results/alignment", mode: 'copy', overwrite: true
 
     input:
     tuple val(sample_id), path(sam)

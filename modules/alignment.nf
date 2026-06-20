@@ -2,7 +2,7 @@ process ALIGNMENT {
 
     tag "$sample_id"
 
-    publishDir "results/alignment", mode: 'copy'
+    publishDir "results/alignment", mode: 'copy', overwrite: true
 
     input:
     tuple val(sample_id), path(reads)

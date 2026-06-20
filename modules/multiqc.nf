@@ -1,6 +1,6 @@
 process MULTIQC {
 
-    publishDir "results/multiqc", mode: 'copy'
+    publishDir "results/multiqc", mode: 'copy', overwrite: true
 
     input:
     path qc_files

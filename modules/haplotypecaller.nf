@@ -2,7 +2,7 @@ process HAPLOTYPECALLER {
 
     tag "$sample_id"
 
-    publishDir "results/vcf", mode: 'copy'
+    publishDir "results/vcf", mode: 'copy', overwrite: true
     input:
     tuple val(sample_id), path(bam), path(bai)
     path ref

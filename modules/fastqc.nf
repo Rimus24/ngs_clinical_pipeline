@@ -1,6 +1,6 @@
 process FASTQC {
 
-    publishDir "results/fastqc", mode: 'copy'
+    publishDir "results/fastqc", mode: 'copy', overwrite: true
 
     input:
     tuple val(sample_id), path(reads)

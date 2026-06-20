@@ -4,7 +4,7 @@ process ADD_READGROUPS {
 
     container 'broadinstitute/picard:2.27.5'
 
-    publishDir "results/alignment", mode: 'copy'
+    publishDir "results/alignment", mode: 'copy', overwrite: true
 
     input:
     tuple val(sample_id), path(bam)
